@@ -6,6 +6,10 @@ A Python port of xterm.js using Sanic for web-based terminal emulation.
 
 XTerm-Py is a comprehensive Python implementation of the popular xterm.js terminal emulator, designed to work with the Sanic async web framework. It provides a full-featured terminal emulator that can be embedded in web applications.
 
+Example Integration:
+<img width="988" height="736" alt="image" src="https://github.com/user-attachments/assets/1d1abc95-f867-4f48-9061-9305081b6513" />
+
+
 ## Features
 
 - Full terminal emulation with ANSI escape sequence support
